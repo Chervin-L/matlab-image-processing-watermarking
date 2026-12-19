@@ -51,18 +51,22 @@ The strokes of 水 remain recognizable after noise, but speckles appear inside t
 
 ## Other experiments
 
-Figure 6.3 shows four examples. The median-filter example still contains visible color noise. The gamma transform darkens the background, while multilevel thresholding separates the mountain ridges into tonal regions.
+Open [snake2.png](pic/snake2.png) and click **伽马变换** (gamma) once. The background darkens while the snake stays yellow-green. For RGB images the GUI transforms only the HSV value channel (`V → V³`). For grayscale it cubes the normalized intensity directly. **Save** writes the result as JPEG. Each click processes the current result, so use **Reset** to start from the original.
+
+The gamma pair comes from the current GUI callback. The other three pairs come from figure 6.3 of the report. See the [grayscale and color gamma examples](docs/image-processing.md#contrast).
 
 | Nearest-neighbor rotation (45°) | Median filtering after noise |
 | :---: | :---: |
 | ![Nearest-neighbor rotation (45°)](docs/images/rotation-pair.png) | ![Median filtering after noise](docs/images/median-pair.png) |
 
-| Gamma transform (γ = 3) | Multilevel thresholding |
+| Color gamma transform (HSV, γ = 3) | Multilevel thresholding |
 | :---: | :---: |
-| ![Gamma transform (γ = 3)](docs/images/gamma-pair.png) | ![Multilevel thresholding](docs/images/thresholds-pair.png) |
+| ![Original and darkened image with the snake still yellow-green](docs/images/gamma-pair.png) | ![Multilevel thresholding](docs/images/thresholds-pair.png) |
 
 ## Implementation notes
 
-Keep [test2.m](GUI%20code/test2.m) and [test2.fig](GUI%20code/test2.fig) together. The former contains the callbacks and the latter defines the controls. [pic](pic/) contains example inputs and outputs. [docs/images](docs/images/) contains the diagrams and report excerpts.
+Keep [test2.m](GUI%20code/test2.m) and [test2.fig](GUI%20code/test2.fig) together. The former contains the callbacks and the latter defines the controls. [pic](pic/) contains example inputs and outputs. [docs/images](docs/images/) contains diagrams and experimental comparisons.
+
+Run `runtests('tests/testGamma.m')` from the repository root to check the displayed result, save buffer and original image for RGB and grayscale inputs.
 
 Some tools require RGB input, including channel-wise median filtering. Reset after converting to grayscale or binary.

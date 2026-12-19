@@ -53,7 +53,7 @@ subplot(1,2,2); imhist(E)
 
 ## 2. 分段灰度与伽马变换 · Contrast
 
-仍用灰度图。点 **伽马变换**，观察左侧背光的楼体，再试 **分段灰度变换**。前者对归一化亮度做幂运算，后者可以只拉大指定灰度区间的差异。
+仍用灰度图。点一次 **伽马变换**，观察左侧背光的楼体，再点 **Reset → 分段灰度变换**。前者对归一化亮度做幂运算，后者可以只拉大指定灰度区间的差异。
 
 ![从左到右为伽马 0.5、1、2、3、5，同一座楼的暗部逐渐变黑](images/basics-gamma.png)
 
@@ -72,6 +72,26 @@ figure; montage(views, 'Size', [1 5])
 % Stretch input levels 50–160 across 10%–90% of the output range.
 piecewise = interp1([0 50 160 255], [0 0.1 0.9 1], double(G));
 figure; imshowpair(G, im2uint8(piecewise), 'montage')
+```
+
+</details>
+
+### 彩色拓展 · Gamma on RGB images
+
+用 **Open** 重新打开 `pic/Fig_2.jpg`，点一次 **伽马变换**。观察蓝色天空与橙色墙面：它们变暗了，但仍能分辨颜色。GUI 将 RGB 转为 HSV，只把明度 `V` 变为 `V³`，再转回 RGB。色相和饱和度在运算时保持不变，转换为 8 位图像时很暗的颜色可能因舍入而丢失细节。
+
+**Save** 保存当前结果。再次点击 **伽马变换** 会对已变暗的图像继续处理；比较不同参数或进入下一组实验前，请先点 **Reset**。
+
+**Try it** · Open the RGB photo and click **伽马变换** once. Only the HSV value channel is cubed. **Save** exports the color result; **Reset** restores the original. See the [snake example](../README.md#other-experiments).
+
+<details>
+<summary>MATLAB · 只调整 HSV 明度 / Adjust value only</summary>
+
+```matlab
+hsvImage = rgb2hsv(im2double(I));
+hsvImage(:,:,3) = hsvImage(:,:,3).^3;
+colorGamma = im2uint8(hsv2rgb(hsvImage));
+figure; imshowpair(I, colorGamma, 'montage')
 ```
 
 </details>

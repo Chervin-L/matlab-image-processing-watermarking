@@ -51,18 +51,22 @@ test2
 
 ## 其他图像处理实验
 
-报告图 6.3 展示了四种处理效果。中值滤波示例仍有可见的彩色噪点。伽马变换压暗了背景，多阈值分割则将山体分成不同灰度区域。
+用 **Open** 打开 [snake2.png](pic/snake2.png)，点击一次 **伽马变换**。背景变暗，蛇身仍呈黄绿色。RGB 图像只对 HSV 明度做 `V → V³` 变换，灰度图则直接对归一化灰度值做三次方运算。**Save** 可将结果保存为 JPEG，**Reset** 恢复原图。重复点击会在上次结果上继续变换。
+
+伽马对照图由当前 GUI 回调生成，其余三组摘自报告图 6.3。参见[灰度与彩色伽马实验](docs/image-processing.md#contrast)。
 
 | 最近邻旋转 45° | 加噪后中值滤波 |
 | :---: | :---: |
 | ![最近邻旋转 45°](docs/images/rotation-pair.png) | ![加噪后中值滤波](docs/images/median-pair.png) |
 
-| 伽马变换（γ = 3） | 多阈值分割 |
+| 彩色伽马变换（HSV，γ = 3） | 多阈值分割 |
 | :---: | :---: |
-| ![伽马变换（γ = 3）](docs/images/gamma-pair.png) | ![多阈值分割](docs/images/thresholds-pair.png) |
+| ![左为原图，右为仅调整明度后仍保留黄绿色的蛇](docs/images/gamma-pair.png) | ![多阈值分割](docs/images/thresholds-pair.png) |
 
 ## 工程说明
 
-[回调代码 test2.m](GUI%20code/test2.m) 和 [界面布局 test2.fig](GUI%20code/test2.fig) 需放在同一目录。[pic](pic/) 存放样例输入和输出，[docs/images](docs/images/) 存放流程图与报告实验图区。
+[回调代码 test2.m](GUI%20code/test2.m) 和 [界面布局 test2.fig](GUI%20code/test2.fig) 需放在同一目录。[pic](pic/) 存放样例输入和输出，[docs/images](docs/images/) 存放流程图和实验对照图。
+
+在项目根目录运行 `runtests('tests/testGamma.m')`，检查彩色和灰度输入的显示结果、保存缓存及原图是否符合预期。
 
 逐通道中值滤波等功能需要 RGB 输入，灰度化或二值化后请先重置。

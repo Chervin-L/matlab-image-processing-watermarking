@@ -656,19 +656,25 @@ guidata(hObject,handles);
 
 % --- Executes on button press in change2.Ù¤Âí
 function change2_Callback(hObject, eventdata, handles)
-I=handles.img;
-h=size(I,1),w=size(I,2);
-I4=zeros(h,w);
-for i=1:h
-    for j=1:w
-        I4(i,j)=(255/255.^3)*double(I(i,j)).^3;
-    end
+if ~isfield(handles, 'img') || isempty(handles.img)
+    warndlg('Open an image first.');
+    return
 end
-I4=uint8(I4);
-axes(handles.g2); 
-cla; 
-imshow(I4);
-guidata(hObject,handles);
+
+I = im2double(handles.img);
+gamma = 3;
+if size(I, 3) == 3
+    % Adjust only value to preserve hue and saturation before quantization.
+    hsv = rgb2hsv(I);
+    hsv(:,:,3) = hsv(:,:,3).^gamma;
+    J = hsv2rgb(hsv);
+else
+    J = I.^gamma;
+end
+
+handles.img = im2uint8(J);
+imshow(handles.img, 'Parent', handles.g2);
+guidata(hObject, handles);
 
 
 % --- Executes on button press in change2.Êý×ÖË®Ó¡
