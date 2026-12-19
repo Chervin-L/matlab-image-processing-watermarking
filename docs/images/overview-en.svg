@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 1120" width="1580" height="1120" font-family="Arial, 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#171717">
+<title>GUIDE development workflow and GUI features</title>
+<rect width="1580" height="1120" fill="#f1f1f1"/><path d="M500 0V1120" stroke="#fff" stroke-width="24"/>
+<path d="M65 135l80 -90h290l-80 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="100.54" font-size="31" font-weight="400">Launch GUIDE</text>
+<path d="M250 135V214" stroke="#111" stroke-width="5"/><path d="M250 233l-15 -25h30Z"/>
+<path d="M37 323l0 -90h426l0 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="288.54" font-size="31" font-weight="400">Add buttons and axes</text>
+<path d="M250 323V391" stroke="#111" stroke-width="5"/><path d="M250 410l-15 -25h30Z"/>
+<path d="M70 522l0 -112h360l0 112Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="456.54" font-size="31" font-weight="400">Set control properties</text>
+<text x="250" y="501.52" font-size="28" font-weight="400">test2.fig</text>
+<path d="M250 522V579" stroke="#111" stroke-width="5"/><path d="M250 598l-15 -25h30Z"/>
+<path d="M74 710l0 -112h352l0 112Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="644.54" font-size="31" font-weight="400">Write callbacks</text>
+<text x="250" y="689.52" font-size="28" font-weight="400">test2.m</text>
+<path d="M250 710V778" stroke="#111" stroke-width="5"/><path d="M250 797l-15 -25h30Z"/>
+<path d="M100 887l0 -90h300l0 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="852.54" font-size="31" font-weight="400">Save and run</text>
+<path d="M250 887V966" stroke="#111" stroke-width="5"/><path d="M250 985l-15 -25h30Z"/>
+<path d="M87 1075l80 -90h246l-80 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="1040.54" font-size="31" font-weight="400">GUI</text>
+<path d="M688 552C755 552 731 50 798 50" stroke="#bd5bdf" stroke-width="3.5" fill="none"/>
+<path d="M988 50C1031 50 1007 50 1050 50" stroke="#bd5bdf" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="28" width="418" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1259" y="57.480000000000004" font-size="22" font-weight="400">Open · Reset · Save JPEG · Exit</text>
+<rect x="798" y="22" width="190" height="56" rx="28" fill="white" stroke="#bd5bdf" stroke-width="3.5"/>
+<text x="893" y="58.16" font-size="24" font-weight="600">File</text>
+<path d="M688 552C755 552 731 160 798 160" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<path d="M988 160C1031 160 1007 119 1050 119" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="97" width="510" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1305" y="126.48" font-size="22" font-weight="400">Scale · Flip horizontally or vertically</text>
+<path d="M988 160C1031 160 1007 201 1050 201" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<path d="M1210 201C1267 201 1243 174 1300 174" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1300" y="152" width="246" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1423" y="181.48" font-size="22" font-weight="400">Nearest neighbor</text>
+<path d="M1210 201C1267 201 1243 228 1300 228" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1300" y="206" width="246" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1423" y="235.48" font-size="22" font-weight="400">Bilinear</text>
+<rect x="1050" y="179" width="160" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1130" y="208.48" font-size="22" font-weight="400">Rotate 45°</text>
+<rect x="798" y="132" width="190" height="56" rx="28" fill="white" stroke="#449fe8" stroke-width="3.5"/>
+<text x="893" y="168.16" font-size="24" font-weight="600">Geometry</text>
+<path d="M688 552C755 552 731 274 798 274" stroke="#17aaa2" stroke-width="3.5" fill="none"/>
+<path d="M988 274C1031 274 1007 274 1050 274" stroke="#17aaa2" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="252" width="467" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1283.5" y="281.48" font-size="22" font-weight="400">Poisson · Salt &amp; pepper · Gaussian</text>
+<rect x="798" y="246" width="190" height="56" rx="28" fill="white" stroke="#17aaa2" stroke-width="3.5"/>
+<text x="893" y="282.16" font-size="24" font-weight="600">Noise</text>
+<path d="M688 552C755 552 731 358 798 358" stroke="#39b875" stroke-width="3.5" fill="none"/>
+<path d="M988 358C1031 358 1007 358 1050 358" stroke="#39b875" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="336" width="198" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1149" y="365.48" font-size="22" font-weight="400">Mean · Median</text>
+<rect x="798" y="330" width="190" height="56" rx="28" fill="white" stroke="#39b875" stroke-width="3.5"/>
+<text x="893" y="366.16" font-size="24" font-weight="600">Spatial filters</text>
+<path d="M688 552C755 552 731 490 798 490" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<path d="M988 490C1031 490 1007 436 1050 436" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="414" width="210" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1155" y="443.48" font-size="22" font-weight="400">Ideal low-pass</text>
+<path d="M988 490C1031 490 1007 490 1050 490" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="468" width="296" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1198" y="497.48" font-size="22" font-weight="400">Butterworth high-pass</text>
+<path d="M988 490C1031 490 1007 544 1050 544" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="522" width="149" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1124.5" y="551.48" font-size="22" font-weight="400">Band-stop</text>
+<rect x="798" y="462" width="190" height="56" rx="28" fill="white" stroke="#ef9808" stroke-width="3.5"/>
+<text x="893" y="498.16" font-size="24" font-weight="600">FFT filters</text>
+<path d="M688 552C755 552 731 630 798 630" stroke="#e06754" stroke-width="3.5" fill="none"/>
+<path d="M988 630C1031 630 1007 630 1050 630" stroke="#e06754" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="608" width="430" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1265" y="637.48" font-size="22" font-weight="400">Sobel · Laplacian · Unsharp mask</text>
+<rect x="798" y="602" width="190" height="56" rx="28" fill="white" stroke="#e06754" stroke-width="3.5"/>
+<text x="893" y="638.16" font-size="24" font-weight="600">Edges</text>
+<path d="M688 552C755 552 731 716 798 716" stroke="#e9519a" stroke-width="3.5" fill="none"/>
+<path d="M988 716C1031 716 1007 716 1050 716" stroke="#e9519a" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="694" width="418" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1259" y="723.48" font-size="22" font-weight="400">Global · Iterative · Multilevel</text>
+<rect x="798" y="688" width="190" height="56" rx="28" fill="white" stroke="#e9519a" stroke-width="3.5"/>
+<text x="893" y="724.16" font-size="24" font-weight="600">Thresholds</text>
+<path d="M688 552C755 552 731 802 798 802" stroke="#bf5cde" stroke-width="3.5" fill="none"/>
+<path d="M988 802C1031 802 1007 802 1050 802" stroke="#bf5cde" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="780" width="332" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1216" y="809.48" font-size="22" font-weight="400">Piecewise linear · Gamma</text>
+<rect x="798" y="774" width="190" height="56" rx="28" fill="white" stroke="#bf5cde" stroke-width="3.5"/>
+<text x="893" y="810.16" font-size="24" font-weight="600">Intensity</text>
+<path d="M688 552C755 552 731 897 798 897" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<path d="M988 897C1031 897 1007 870 1050 870" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="848" width="308" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1204" y="877.48" font-size="22" font-weight="400">Histogram equalization</text>
+<path d="M988 897C1031 897 1007 924 1050 924" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="902" width="332" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1216" y="931.48" font-size="22" font-weight="400">Connected component area</text>
+<rect x="798" y="869" width="190" height="56" rx="28" fill="white" stroke="#449fe8" stroke-width="3.5"/>
+<text x="893" y="905.16" font-size="24" font-weight="600">Other</text>
+<path d="M688 552C755 552 731 1020 798 1020" stroke="#14966a" stroke-width="3.5" fill="none"/>
+<path d="M988 1020C1031 1020 1007 993 1050 993" stroke="#14966a" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="971" width="492" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1296" y="1000.48" font-size="22" font-weight="400">Embed · Arnold scrambling + block DCT</text>
+<path d="M988 1020C1031 1020 1007 1047 1050 1047" stroke="#14966a" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="1025" width="510" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1305" y="1054.48" font-size="22" font-weight="400">Recover · DCT difference + inverse shuffle</text>
+<rect x="798" y="992" width="190" height="56" rx="28" fill="white" stroke="#14966a" stroke-width="3.5"/>
+<text x="893" y="1028.16" font-size="24" font-weight="600">Watermark</text>
+<rect x="530" y="514" width="160" height="76" rx="38" fill="white" stroke="#5859e9" stroke-width="3.5"/>
+<text x="610" y="561.86" font-size="29" font-weight="600">GUI</text>
+</svg>

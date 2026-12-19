@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 1120" width="1580" height="1120" font-family="Arial, 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle" fill="#171717">
+<title>GUIDE 开发流程与 GUI 功能</title>
+<rect width="1580" height="1120" fill="#f1f1f1"/><path d="M500 0V1120" stroke="#fff" stroke-width="24"/>
+<path d="M65 135l80 -90h290l-80 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="102.58" font-size="37" font-weight="400">guide 命令</text>
+<path d="M250 135V214" stroke="#111" stroke-width="5"/><path d="M250 233l-15 -25h30Z"/>
+<path d="M37 323l0 -90h426l0 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="290.58" font-size="37" font-weight="400">拖放按钮与坐标轴</text>
+<path d="M250 323V391" stroke="#111" stroke-width="5"/><path d="M250 410l-15 -25h30Z"/>
+<path d="M70 522l0 -112h360l0 112Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="458.58" font-size="37" font-weight="400">设置控件属性</text>
+<text x="250" y="501.52" font-size="28" font-weight="400">test2.fig</text>
+<path d="M250 522V579" stroke="#111" stroke-width="5"/><path d="M250 598l-15 -25h30Z"/>
+<path d="M74 710l0 -112h352l0 112Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="646.58" font-size="37" font-weight="400">编写回调函数</text>
+<text x="250" y="689.52" font-size="28" font-weight="400">test2.m</text>
+<path d="M250 710V778" stroke="#111" stroke-width="5"/><path d="M250 797l-15 -25h30Z"/>
+<path d="M100 887l0 -90h300l0 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="854.58" font-size="37" font-weight="400">保存并运行</text>
+<path d="M250 887V966" stroke="#111" stroke-width="5"/><path d="M250 985l-15 -25h30Z"/>
+<path d="M87 1075l80 -90h246l-80 90Z" stroke="#151515" stroke-width="5" fill="none"/>
+<text x="250" y="1042.58" font-size="37" font-weight="400">GUI 界面</text>
+<path d="M688 552C755 552 731 50 798 50" stroke="#bd5bdf" stroke-width="3.5" fill="none"/>
+<path d="M954 50C1014 50 990 50 1050 50" stroke="#bd5bdf" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="28" width="447" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1273.5" y="58.16" font-size="24" font-weight="400">打开文件 · 重置 · 保存 · 退出</text>
+<rect x="798" y="22" width="156" height="56" rx="28" fill="white" stroke="#bd5bdf" stroke-width="3.5"/>
+<text x="876" y="59.18" font-size="27" font-weight="600">基本功能</text>
+<path d="M688 552C755 552 731 160 798 160" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<path d="M954 160C1014 160 990 119 1050 119" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="97" width="391" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1245.5" y="127.16" font-size="24" font-weight="400">放大和缩小 · 水平和垂直镜像</text>
+<path d="M954 160C1014 160 990 201 1050 201" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<path d="M1210 201C1267 201 1243 174 1300 174" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1300" y="152" width="246" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1423" y="182.16" font-size="24" font-weight="400">最近邻插值法</text>
+<path d="M1210 201C1267 201 1243 228 1300 228" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1300" y="206" width="246" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1423" y="236.16" font-size="24" font-weight="400">双线性插值法</text>
+<rect x="1050" y="179" width="160" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1130" y="209.16" font-size="24" font-weight="400">旋转 45°</text>
+<rect x="798" y="132" width="156" height="56" rx="28" fill="white" stroke="#449fe8" stroke-width="3.5"/>
+<text x="876" y="169.18" font-size="27" font-weight="600">几何变换</text>
+<path d="M688 552C755 552 731 274 798 274" stroke="#17aaa2" stroke-width="3.5" fill="none"/>
+<path d="M954 274C1014 274 990 274 1050 274" stroke="#17aaa2" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="252" width="458" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1279" y="282.16" font-size="24" font-weight="400">泊松噪声 · 椒盐噪声 · 高斯噪声</text>
+<rect x="798" y="246" width="156" height="56" rx="28" fill="white" stroke="#17aaa2" stroke-width="3.5"/>
+<text x="876" y="283.18" font-size="27" font-weight="600">添加噪声</text>
+<path d="M688 552C755 552 731 358 798 358" stroke="#39b875" stroke-width="3.5" fill="none"/>
+<path d="M954 358C1014 358 990 358 1050 358" stroke="#39b875" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="336" width="291" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1195.5" y="366.16" font-size="24" font-weight="400">均值滤波 · 中值滤波</text>
+<rect x="798" y="330" width="156" height="56" rx="28" fill="white" stroke="#39b875" stroke-width="3.5"/>
+<text x="876" y="367.18" font-size="27" font-weight="600">空域滤波</text>
+<path d="M688 552C755 552 731 490 798 490" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<path d="M954 490C1014 490 990 436 1050 436" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="414" width="313" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1206.5" y="444.16" font-size="24" font-weight="400">低通滤波器（理想低通）</text>
+<path d="M954 490C1014 490 990 490 1050 490" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="468" width="363" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1231.5" y="498.16" font-size="24" font-weight="400">高通滤波器（巴特沃斯高通）</text>
+<path d="M954 490C1014 490 990 544 1050 544" stroke="#ef9808" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="522" width="163" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1131.5" y="552.16" font-size="24" font-weight="400">带阻滤波器</text>
+<rect x="798" y="462" width="156" height="56" rx="28" fill="white" stroke="#ef9808" stroke-width="3.5"/>
+<text x="876" y="499.18" font-size="27" font-weight="600">频域滤波</text>
+<path d="M688 552C755 552 731 630 798 630" stroke="#e06754" stroke-width="3.5" fill="none"/>
+<path d="M954 630C1014 630 990 630 1050 630" stroke="#e06754" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="608" width="494" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1297" y="638.16" font-size="24" font-weight="400">索贝尔算子 · 拉普拉斯算子 · 反锐化</text>
+<rect x="798" y="602" width="156" height="56" rx="28" fill="white" stroke="#e06754" stroke-width="3.5"/>
+<text x="876" y="639.18" font-size="27" font-weight="600">边缘提取</text>
+<path d="M688 552C755 552 731 716 798 716" stroke="#e9519a" stroke-width="3.5" fill="none"/>
+<path d="M954 716C1014 716 990 716 1050 716" stroke="#e9519a" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="694" width="494" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1297" y="724.16" font-size="24" font-weight="400">全局阈值法 · 迭代阈值法 · 多阈值法</text>
+<rect x="798" y="688" width="156" height="56" rx="28" fill="white" stroke="#e9519a" stroke-width="3.5"/>
+<text x="876" y="725.18" font-size="27" font-weight="600">阈值分割</text>
+<path d="M688 552C755 552 731 802 798 802" stroke="#bf5cde" stroke-width="3.5" fill="none"/>
+<path d="M954 802C1014 802 990 802 1050 802" stroke="#bf5cde" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="780" width="341" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1220.5" y="810.16" font-size="24" font-weight="400">分段灰度变换 · 伽马变换</text>
+<rect x="798" y="774" width="156" height="56" rx="28" fill="white" stroke="#bf5cde" stroke-width="3.5"/>
+<text x="876" y="811.18" font-size="27" font-weight="600">灰度变换</text>
+<path d="M688 552C755 552 731 897 798 897" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<path d="M954 897C1014 897 990 870 1050 870" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="848" width="188" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1144" y="878.16" font-size="24" font-weight="400">直方图均衡化</text>
+<path d="M954 897C1014 897 990 924 1050 924" stroke="#449fe8" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="902" width="213" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1156.5" y="932.16" font-size="24" font-weight="400">求连通区域面积</text>
+<rect x="798" y="869" width="156" height="56" rx="28" fill="white" stroke="#449fe8" stroke-width="3.5"/>
+<text x="876" y="906.18" font-size="27" font-weight="600">其他</text>
+<path d="M688 552C755 552 731 1020 798 1020" stroke="#14966a" stroke-width="3.5" fill="none"/>
+<path d="M954 1020C1014 1020 990 993 1050 993" stroke="#14966a" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="971" width="442" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1271" y="1001.16" font-size="24" font-weight="400">加水印（Arnold 置乱与分块 DCT）</text>
+<path d="M954 1020C1014 1020 990 1047 1050 1047" stroke="#14966a" stroke-width="3.5" fill="none"/>
+<rect x="1050" y="1025" width="394" height="44" rx="22" fill="white" stroke="none" stroke-width="3.5"/>
+<text x="1247" y="1055.16" font-size="24" font-weight="400">提水印（DCT 系数差与反置乱）</text>
+<rect x="798" y="992" width="156" height="56" rx="28" fill="white" stroke="#14966a" stroke-width="3.5"/>
+<text x="876" y="1029.18" font-size="27" font-weight="600">数字水印</text>
+<rect x="530" y="514" width="160" height="76" rx="38" fill="white" stroke="#5859e9" stroke-width="3.5"/>
+<text x="610" y="561.86" font-size="29" font-weight="600">GUI 界面</text>
+</svg>
