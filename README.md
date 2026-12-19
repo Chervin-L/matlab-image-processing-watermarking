@@ -4,6 +4,8 @@
 
 Compare an image with its processed version in a MATLAB GUIDE interface. The watermark demo scrambles a small image with an Arnold transform and embeds it in discrete cosine transform (DCT) coefficients.
 
+[GUI basics: five hands-on experiments](docs/image-processing.md) · Explore histograms, contrast, geometry, noise filtering and segmentation on one photograph, with side-by-side results and MATLAB examples.
+
 ![GUIDE development workflow and all GUI controls](docs/images/overview-en.svg)
 
 ## Run the demo
